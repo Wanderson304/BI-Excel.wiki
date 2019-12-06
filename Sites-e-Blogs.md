@@ -1,4 +1,6 @@
 
 **Sites e Blogs**
 
-[luz](https://luz.vc/) - Vendas e modelos de planilha<br>
+[Luz](https://luz.vc/) <br>
+[Aprenderexce](https://www.aprenderexcel.com.br/2015/tutoriais/criando-segmentacao-de-dados-no-excel
+) <br>
