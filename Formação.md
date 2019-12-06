@@ -46,9 +46,6 @@ Treinamentos
 
 **Funções importantes**
 
-[PROCH, PROCHV, INDICE E CORRESP](https://www.youtube.com/watch?v=OLv5vZ_4n1Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=6) <br>
-[Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
-[DESLOC](https://www.youtube.com/watch?v=KXSBjTJNGjA) <br>
 
 
 
