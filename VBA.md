@@ -14,3 +14,5 @@
 **Outros**
 
 [Enviar e-mail usando VBA](https://www.aprenderexcel.com.br/2017/vba/enviando-e-mail-diretamente-pelo-excel) <br>
+[Conectar Excel com SQL](https://www.youtube.com/watch?v=UhZ77HAUBnk&feature=youtu.be) <br>
+[Conectar Excel com SQL II](https://www.youtube.com/watch?v=Z3J0X79Ivjw) <br>
