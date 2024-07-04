@@ -1,6 +1,7 @@
 
 Treinamentos
 
+Associado a [Excel](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Excel) <br>
 
 **Cursos de Dash**
 
