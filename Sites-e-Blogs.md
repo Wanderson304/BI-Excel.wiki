@@ -2,6 +2,7 @@
 **Sites e Blogs**
 
 [Ninja do Excel](https://www.youtube.com/@ninjadoexcel) <br>
+[Curso de Excel](https://www.youtube.com/@cursodeexcelonline) <br>
 [Luz](https://luz.vc/) <br>
 [Excelente João](https://www.youtube.com/c/ExcelenteJo%C3%A3o) <br>
 [Aprenderexce](https://www.aprenderexcel.com.br/2015/tutoriais/criando-segmentacao-de-dados-no-excel
