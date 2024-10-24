@@ -10,11 +10,6 @@ Associado a [VBA](https://github.com/Wanderson304/BI-VBA/wiki/1.0-Treinamentos) 
 [Venda x Meta 2](https://www.youtube.com/watch?v=jUCLGLJW2WQ&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9&index=2) <br>
 [Transformação de Dados no Excel](https://www.youtube.com/watch?v=freWt9p9ilw&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9&index=3) <br>
 
-**Tabelas Dinâmicas**
-
-
-
-
 
 
 
