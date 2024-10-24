@@ -1,8 +1,9 @@
 
 Treinamentos
 
-Associado a [Excel](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Excel) <br>
+Associado a [BI - Microasoft](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Excel) - [[Migrar para lá]]<br>
 Associado a [VBA](https://github.com/Wanderson304/BI-VBA/wiki/1.0-Treinamentos) <br>
+Associado a [](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Excel) <br>
 
 **Cursos de Dash**
 
