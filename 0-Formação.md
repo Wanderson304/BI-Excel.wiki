@@ -12,6 +12,10 @@ Associado a [VBA](https://github.com/Wanderson304/BI-VBA/wiki/1.0-Treinamentos) 
 
 **Obs:** intercalar com projetos
 
+Consultas - [Usar como consultas](https://github.com/Wanderson304/BI-VBA/wiki/Usar-como-consultas)
+
+[Coleção guia do Excel](https://www.youtube.com/watch?v=3lNm3Ui2shw&list=PL2uOz4zDkhda_pXL0qyZ9BQP2zmyhl1po) - [[TOP]] <br>
+[Hashtag Treinamentos](https://www.youtube.com/watch?v=DgDWchaS34w&list=PLxjKFMYkZ9OdV7vanbNlh5hzXjbVKIU1g) <br>
 
 
 
