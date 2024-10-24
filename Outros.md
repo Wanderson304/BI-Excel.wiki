@@ -6,3 +6,7 @@
 [Curso Planejamento Call Center](https://www.youtube.com/watch?v=pJ233B2_iHM&list=PLzEHVlj-ADZApD7OuDCMTsLob8X2OVjay) <br>
 [Calculo de Porcentagem de comissão](https://www.youtube.com/watch?v=PZXeHdzRlcQ&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA&index=12) <br>
 
+[Formulas em inglês](https://www.guiadoexcel.com.br/traducao-das-formulas-excel-ingles-portugues/) <br>
+[Gráfico de Barras com Progresso no Excel - Aprenda a Criar este Gráfico para seus Dashboards](https://www.youtube.com/watch?v=6x_IK2YNSeY&t=394s) <br>
+[Barra de Progresso Automática com CheckList no Excel | Planilha Dinâmica e Interativa](https://www.youtube.com/watch?v=mU05sSY7Sy4) <br>
+
