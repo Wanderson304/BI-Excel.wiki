@@ -19,3 +19,4 @@
 [Leandro Alves](https://www.youtube.com/user/GuruDoExcel/playlists) <br>
 [Karen Abecia](https://www.youtube.com/channel/UC32sdzk729lRo16PutQhZ4g) - Dashboard<br>
 [Aprender Excel](https://www.aprenderexcel.com.br/2017/vba/enviando-e-mail-diretamente-pelo-excel) <br>
+
