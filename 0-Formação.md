@@ -16,12 +16,6 @@ Associado a [VBA](https://github.com/Wanderson304/BI-VBA/wiki/1.0-Treinamentos) 
 
 
 
-**Funções importantes**
-
-[Função de banco de Dados](https://www.aprenderexcel.com.br/2017/artigos/funcoes-de-banco-de-dados-no-excel) <br>
-[PROCH, PROCHV, INDICE E CORRESP](https://www.youtube.com/watch?v=OLv5vZ_4n1Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=6) <br>
-[Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
-[DESLOC](https://www.youtube.com/watch?v=KXSBjTJNGjA) <br>
 
 
 
