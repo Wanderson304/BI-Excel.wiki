@@ -1,3 +1,3 @@
 **Conexões  e ADO**
 
-[Excel VBA - Conexão ADO](https://www.youtube.com/playlist?list=PLcXX4w8bcLwYnuRaPun-9w5VcwoUQW9IX) <br>
+[Home](https://github.com/Wanderson304/BI-VBA/wiki/Conex%C3%B5es-e-ADO) <br>
