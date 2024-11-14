@@ -10,9 +10,10 @@
 
 [Função de banco de Dados](https://www.aprenderexcel.com.br/2017/artigos/funcoes-de-banco-de-dados-no-excel) <br>
 [PROCH, PROCHV, INDICE E CORRESP](https://www.youtube.com/watch?v=OLv5vZ_4n1Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=6) <br>
-[ÍNDICE e CORRESP](https://www.hashtagtreinamentos.com/indice-e-corresp-excel?gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilymsimYx72MVCy5naViV_V-ocHNvVn1lC-NuFlYSzyFH92pVrNKdtncaAvR6EALw_wcB) <br>
+[ÍNDICE e CORRESP](https://www.hashtagtreinamentos.com/indice-e-corresp-excel?gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilymsimYx72MVCy5naViV_V-ocHNvVn1lC-NuFlYSzyFH92pVrNKdtncaAvR6EALw_wcB) [[Busca]]<br> <br>
 [Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
 [DESLOC](https://www.youtube.com/watch?v=KXSBjTJNGjA) <br>
 [Como Utilizar Cont.SE para Fazer CONTAGEM com Critérios no EXCEL](https://www.youtube.com/watch?v=n7ZdZ8g8XwY&t=275s) <br>
 [Função SE com Função CONT SE com Função OU - Como UNIR Fórmulas no Excel](https://www.youtube.com/watch?v=JG9xohlwaz4) <br>
+[Função INDIRETO e fórmulas baseadas em Interseção](https://www.youtube.com/watch?v=Vf-7EEGewBo&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=5) - [[Busca]]<br> 
 
