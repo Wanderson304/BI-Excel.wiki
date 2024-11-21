@@ -1,3 +1,4 @@
 **Data e Hora**
 
 [Como Calcular HORAS TRABALHADAS no Excel - Soma com Mais de 24H](https://www.youtube.com/watch?v=9auMeCdsLRE) <br>
+[Excel Como calcular horas e valores](https://www.youtube.com/watch?v=z-nNamA1UCo&list=PL2uOz4zDkhdZnlk68U09LpvU7S_T_9g2t) <br>
