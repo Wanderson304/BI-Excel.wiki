@@ -16,5 +16,9 @@
 [GRÁFICO QUE MUDA DE COR AUTOMATICAMENTE PASSO A PASSO](https://www.youtube.com/watch?v=FA_D8WQ7xik&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=27) <br>
 [Aula - Dashboard com letreiro digital - com Karen Abecia e Luis Gustavo](https://www.youtube.com/watch?v=n25jy7EolrE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=31) <br>
 [Dashboard Completo no Excel - Com Segmentação de Dados e Tabela Dinâmica](https://www.youtube.com/watch?v=I2j9U-voai4) <br>
-[Dashboard - vanaçados](https://www.youtube.com/watch?v=MEwigYNZwXw&list=PLbDvAYjpWJ7CpupRYMRkXSN0L92t7nUuF&index=3) - [[Vários Exemplos]]<br> 
+[Dashboard - vanaçados](https://www.youtube.com/watch?v=MEwigYNZwXw&list=PLbDvAYjpWJ7CpupRYMRkXSN0L92t7nUuF&index=3) - [[Vários Exemplos]]<br>
+
+**Outros**
+
+[Dashboard - vários modelos](https://www.youtube.com/playlist?list=PL9mnLvYxL9I7WZ-V1tpV3Q6NbPK9WN8JV) <br> 
 
