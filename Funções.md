@@ -5,6 +5,7 @@
 [Top 10 Funções mais Importantes no Excel | Exemplos Práticos Fórmulas Essenciais ](https://www.youtube.com/watch?v=yvcCGm-T4Ak) <br>
 [Várias funções do Excel - I](https://www.youtube.com/watch?v=IB6YjzYa7YQ&list=PLY6asSDk-MyaaBjQ_lm90cnyAgXmFVrOC) <br>
 [Várias funções do Excel - II](https://www.youtube.com/watch?v=3QBDnpH6Bz4&list=PLcXX4w8bcLwYR9BxDFd2lKkX3W4aZaord) <br>
+[Funções III - Guia do Excel](https://www.youtube.com/watch?v=z-nNamA1UCo&list=PL2uOz4zDkhdZnlk68U09LpvU7S_T_9g2t) <br>
 
 **Outros**
 
