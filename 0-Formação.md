@@ -3,7 +3,7 @@ Treinamentos
 
 Associado a [VBA](https://github.com/Wanderson304/BI-VBA/wiki/1.0-Treinamentos) <br>
 
-[Excel Intermediario I](https://www.youtube.com/watch?v=XNJAkU6ig7Y&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=2) - Aula 5 - 09:00 <br>
+[Excel Intermediario I](https://www.youtube.com/watch?v=XNJAkU6ig7Y&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=2) - Aula 5 - 17:10 <br>
 [COMO MONTAR SEU PRÓPRIO SISTEMA CONTÁBIL EM EXCEL](https://www.youtube.com/watch?v=snO0oqQoCbY) <br>
 
 [Excel Intermediario II](https://www.youtube.com/watch?v=5qKqHxcXQjg) <br>
