@@ -3,7 +3,7 @@ Treinamentos
 
 Associado a [VBA](https://github.com/Wanderson304/BI-VBA/wiki/1.0-Treinamentos) <br>
 
-[Básico atualização](https://dlp.hashtagtreinamentos.com/excel/minicurso/minicurso-dashboards/obrigado?aula=1) - Aula 8 - ... <br>
+[Básico atualização](https://dlp.hashtagtreinamentos.com/excel/minicurso/minicurso-dashboards/obrigado?aula=1) - Aula 9 - ... <br>
 [Excel Intermediário I](https://www.youtube.com/watch?v=XNJAkU6ig7Y&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=2) - Aula 7 - 05:00 <br>
 [COMO MONTAR SEU PRÓPRIO SISTEMA CONTÁBIL EM EXCEL](https://www.youtube.com/watch?v=snO0oqQoCbY) <br>
 
