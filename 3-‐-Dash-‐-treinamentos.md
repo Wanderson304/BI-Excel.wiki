@@ -1,5 +1,9 @@
 **Dash**
 
+[Como CRIAR seu Primeiro DASHBOARD no Excel](https://www.youtube.com/watch?v=cLt3w7s_mGw) <br>
+[Como Fazer Dashboard Moderno e Bonito no Excel em 15 minutos | Grátis p/ Download](https://www.youtube.com/watch?v=tQ0S9SVnsYc) <br>
+[Como Fazer Dashboard Moderno e Completo no Excel | Baixar Grátis | Tabela e Gráfico Dinâmico](https://www.youtube.com/watch?v=VaM2r6vX5E4) <br>
+
 [Mini-curso de Dashboard Parte 1](https://www.youtube.com/watch?v=tnep48b_v0g&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=10) <br>
 [Mini-curso de Dashboard Parte 2](https://www.youtube.com/watch?v=33TGHx9AttY&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=15) <br>
 [Mini-curso de Dashboard Parte 3](https://www.youtube.com/watch?v=5HReTIdgI4Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=17) <br>
@@ -20,6 +24,10 @@
 [Dashboard Completo no Excel - Com Segmentação de Dados e Tabela Dinâmica](https://www.youtube.com/watch?v=I2j9U-voai4) <br>
 [Dashboard - vanaçados](https://www.youtube.com/watch?v=MEwigYNZwXw&list=PLbDvAYjpWJ7CpupRYMRkXSN0L92t7nUuF&index=3) - [[Vários Exemplos]]<br>
 [Serie - Dashboard](https://www.youtube.com/watch?v=s5339JsYH1s&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=1) - <br>
+
+**Projetos**
+
+????
 
 **Outros**
 
