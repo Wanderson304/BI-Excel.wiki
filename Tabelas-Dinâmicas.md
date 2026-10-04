@@ -1,5 +1,6 @@
 **Tabelas Dinâmicas**
 
+[Como CRIAR seu Primeiro DASHBOARD no Excel](https://www.youtube.com/watch?v=cLt3w7s_mGw) <br>
 [Como AUTOMATIZAR seus Relatórios com TABELAS DINÂMICAS no Excel](https://www.youtube.com/watch?v=XN3i3pksV3I) - [[BASE]] <br>
 [Curso Intermediário](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
 [MS-Excel Tabela Dinâmica](https://www.youtube.com/playlist?list=PLzklRS-BYZJqAXUUGZ1oOOjSp0q-VcHsO) <br>
