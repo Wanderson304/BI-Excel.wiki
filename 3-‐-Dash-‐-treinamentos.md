@@ -1,7 +1,7 @@
 **Dash**
 
-[Como CRIAR seu Primeiro DASHBOARD no Excel](https://www.youtube.com/watch?v=cLt3w7s_mGw) - 24:00 <br>
-[Como Fazer Dashboard Moderno e Bonito no Excel em 15 minutos | Grátis p/ Download](https://www.youtube.com/watch?v=tQ0S9SVnsYc) <br>
+[Como CRIAR seu Primeiro DASHBOARD no Excel](https://www.youtube.com/watch?v=cLt3w7s_mGw) - OK <br>
+[Como Fazer Dashboard Moderno e Bonito no Excel em 15 minutos | Grátis p/ Download](https://www.youtube.com/watch?v=tQ0S9SVnsYc) - ... <br>
 [Como Fazer Dashboard Moderno e Completo no Excel | Baixar Grátis | Tabela e Gráfico Dinâmico](https://www.youtube.com/watch?v=VaM2r6vX5E4) <br>
 
 [Mini-curso de Dashboard Parte 1](https://www.youtube.com/watch?v=tnep48b_v0g&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=10) <br>
