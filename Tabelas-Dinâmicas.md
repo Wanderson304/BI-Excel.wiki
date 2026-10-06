@@ -1,7 +1,9 @@
 **Tabelas Dinâmicas**
 
-[Como CRIAR seu Primeiro DASHBOARD no Excel](https://www.youtube.com/watch?v=cLt3w7s_mGw) - [[BASE]] <br>
-[Como AUTOMATIZAR seus Relatórios com TABELAS DINÂMICAS no Excel](https://www.youtube.com/watch?v=XN3i3pksV3I) - [[BASE]] <br>
+[Como CRIAR seu Primeiro DASHBOARD no Excel](https://www.youtube.com/watch?v=cLt3w7s_mGw) - [[BASE]] - OK <br>
+[Como AUTOMATIZAR seus Relatórios com TABELAS DINÂMICAS no Excel](https://www.youtube.com/watch?v=XN3i3pksV3I) - [[BASE]] - OK <br>
+[Como Fazer Dashboard Moderno e Bonito no Excel em 15 minutos | Grátis p/ Download](https://www.youtube.com/watch?v=tQ0S9SVnsYc) - [[BASE]] - OK <br>
+
 [Curso Intermediário](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
 [MS-Excel Tabela Dinâmica](https://www.youtube.com/playlist?list=PLzklRS-BYZJqAXUUGZ1oOOjSp0q-VcHsO) <br>
 [Por quê a Segmentação de dados nem sempre é a melhor opção](https://www.youtube.com/watch?v=-aKWqCexs0A&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&pbjreload=10) <br>
