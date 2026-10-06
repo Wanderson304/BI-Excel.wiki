@@ -10,4 +10,8 @@
 [Tabela Dinâmica - Microsoft Excel](https://www.youtube.com/playlist?list=PLcXX4w8bcLwbr9aivKf7YZ3dmuigKh_nb) <br>
 [5 Recursos Incriveis da TABELA DINÂMICA que Quase Ninguém Conhece no Excel](https://www.youtube.com/watch?v=9SNkgjVBQhk) <br>
 
+**Formato Tabela**
+
+[Tabela no Excel: 5 Vantagens e um Truque que Pouca Gente Conhece](https://www.youtube.com/watch?v=-rIBStvwNtw) - [[BASE]] <br>
+
 
