@@ -3,7 +3,7 @@
 [Como CRIAR seu Primeiro DASHBOARD no Excel](https://www.youtube.com/watch?v=cLt3w7s_mGw) - [[BASE]] - OK <br>
 [Como Fazer Dashboard Moderno e Bonito no Excel em 15 minutos | Grátis p/ Download](https://www.youtube.com/watch?v=tQ0S9SVnsYc) - [[BASE]] - OK <br>
 [Como Fazer Dashboard Moderno e Completo no Excel | Baixar Grátis | Tabela e Gráfico Dinâmico](https://www.youtube.com/watch?v=VaM2r6vX5E4) - [[BASE]] -OK <br>
-[Criando Planilha e Dashboard no Excel Para Gestão de Indicadores e KPI de Produção e Operações](https://www.youtube.com/watch?v=eEZQNxUbSqA) - [[BASE]] - ...  <br>
+[Criando Planilha e Dashboard no Excel Para Gestão de Indicadores e KPI de Produção, Operações e Problemas](https://www.youtube.com/watch?v=eEZQNxUbSqA) - [[BASE]] - ...  <br>
 
 [Mini-curso de Dashboard Parte 1](https://www.youtube.com/watch?v=tnep48b_v0g&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=10) <br>
 [Mini-curso de Dashboard Parte 2](https://www.youtube.com/watch?v=33TGHx9AttY&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=15) <br>
