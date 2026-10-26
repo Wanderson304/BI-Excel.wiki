@@ -33,7 +33,7 @@
 Associado a [Case-Manutenção](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Case-Manuten%C3%A7%C3%A3o) <br>
 
 [omo fazer Dashboard de Manutenção no Excel | Video Completo e Grátis](https://www.youtube.com/watch?v=5lsVW5l-pYc) - [[BASE]] <br>
-[Planilha de Gestão da Manutenção [Baixe Grátis](https://www.youtube.com/watch?v=dKSiHRGVvYg) <br>
+[Planilha de Gestão da Manutenção - Baixe Grátis](https://www.youtube.com/watch?v=dKSiHRGVvYg) <br>
 [DASHBOARD MANUTENÇÃO DE PEÇAS | DASH BRABA](https://www.youtube.com/watch?v=BY6jflAtdhw) <br>
 [COMO CRIAR DASHBOARDS PARA GESTÃO DA MANUTENÇÃO NO EXCEL](https://www.youtube.com/watch?v=ToXtBjql9B4) <br>
 [Excel - Dashboard e Planilha Para Controle de Ordem de Serviço - O.S](https://www.youtube.com/watch?v=qE6Og_Nr8_s) <br>
