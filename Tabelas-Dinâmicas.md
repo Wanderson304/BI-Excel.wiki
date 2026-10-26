@@ -16,4 +16,8 @@
 
 [Tabela no Excel: 5 Vantagens e um Truque que Pouca Gente Conhece](https://www.youtube.com/watch?v=-rIBStvwNtw) - [[BASE]] <br>
 
+**Outros**
+
+[Campo calculado em tabelas dibamicas](https://www.youtube.com/watch?v=eEZQNxUbSqA) - [[BASE]] <br>
+
 
