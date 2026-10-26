@@ -30,7 +30,7 @@
 
 **Manutenção**
 
-Associado a [Case-Manutenção]((https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Case-Manuten%C3%A7%C3%A3o) <br>
+Associado a [Case-Manutenção](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Case-Manuten%C3%A7%C3%A3o) <br>
 
 [omo fazer Dashboard de Manutenção no Excel | Video Completo e Grátis](https://www.youtube.com/watch?v=5lsVW5l-pYc) - [[BASE]] <br>
 [Planilha de Gestão da Manutenção [Baixe Grátis](https://www.youtube.com/watch?v=dKSiHRGVvYg) <br>
