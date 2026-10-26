@@ -23,10 +23,16 @@
 [Aula - Dashboard com letreiro digital - com Karen Abecia e Luis Gustavo](https://www.youtube.com/watch?v=n25jy7EolrE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=31) <br>
 [Dashboard Completo no Excel - Com Segmentação de Dados e Tabela Dinâmica](https://www.youtube.com/watch?v=I2j9U-voai4) <br>
 
-
 [Dashboard - vanaçados](https://www.youtube.com/watch?v=MEwigYNZwXw&list=PLbDvAYjpWJ7CpupRYMRkXSN0L92t7nUuF&index=3) - [[Vários Exemplos]]<br>
 [Serie - Dashboard](https://www.youtube.com/watch?v=s5339JsYH1s&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=1) - <br>
 [Serie - Dashboard II](https://www.youtube.com/watch?v=tQ0S9SVnsYc&list=PLiV4ijpygoSJBPRTxScTP9-cn3lPZYXIU) <br>
+
+**Manutenção**
+
+[DASHBOARD MANUTENÇÃO DE PEÇAS | DASH BRABA](https://www.youtube.com/watch?v=BY6jflAtdhw) <br>
+[]() <br>
+[]() <br>
+[]() <br>
 
 **Projetos**
 
