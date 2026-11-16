@@ -11,6 +11,7 @@
 [Mini-curso de Dashboard Parte 3](https://www.youtube.com/watch?v=5HReTIdgI4Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=17) <br>
 [Gráfico e Dashboard](https://www.youtube.com/watch?v=km9ZMIrdruM&list=PL6qGoGo_993-h9caRuT7qJnFbL_klzH1a) <br>
 [Excel - PLANO DE AÇÃO com DASHBOARD Passo a Passo para Iniciantes e Intermediários](https://www.youtube.com/watch?v=7qtE1vhUu9g) <br>
+[Planilha de Tarefas Diárias Lista de Atividades Excel - Cronograma de Atividades](https://www.youtube.com/watch?v=vWPpbU8yfTg) - [[BASE]] <br>
 
 [Mini-curso de Dashboard com Segmentação de Dados](https://www.youtube.com/watch?v=VEWpUpNG0zg&t=38s) <br>
 [DASHBOARD no Excel com Tabela Dinâmica e Segmentação de Dados](https://www.youtube.com/watch?v=p2SkztHD7KU) <br>
