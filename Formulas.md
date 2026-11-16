@@ -1,3 +1,4 @@
 **Formulas**
 
-[Curso Fórmulas e Funções](https://www.youtube.com/watch?v=au3JnEpcdRk&list=PL6qGoGo_993-fiyeH1wGV0kNsZWmUHBNR) <br>
+1 - [Top 10 Funções mais Importantes no Excel | Exemplos Práticos Fórmulas Essenciais](https://www.youtube.com/watch?v=yvcCGm-T4Ak&t=66s) <br>
+2 - [Curso Fórmulas e Funções](https://www.youtube.com/watch?v=au3JnEpcdRk&list=PL6qGoGo_993-fiyeH1wGV0kNsZWmUHBNR) <br>
