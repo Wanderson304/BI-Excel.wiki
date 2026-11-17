@@ -7,6 +7,7 @@
 [Várias funções do Excel - II](https://www.youtube.com/watch?v=3QBDnpH6Bz4&list=PLcXX4w8bcLwYR9BxDFd2lKkX3W4aZaord) <br>
 [Funções III - Guia do Excel](https://www.youtube.com/watch?v=z-nNamA1UCo&list=PL2uOz4zDkhdZnlk68U09LpvU7S_T_9g2t) <br>
 [Funções Lógicas no Excel: Tome Decisões Inteligentes com Suas Planilhas](https://www.youtube.com/watch?v=58yvUk4RG8k) <br>
+[Como Fazer Função Se, E, Ou, Seerro | Funções Lógicas no Excel para Automatizar Tarefas](https://www.youtube.com/watch?v=d3DjOx-czNI) <br>
 
 **Outros**
 
