@@ -15,6 +15,7 @@
 [SOMASES](https://support.microsoft.com/pt-br/office/fun%C3%A7%C3%A3o-somases-c9e748f5-7ea7-455d-9406-611cebce642b) - [[TOP]] <br>
 [INDIRETO](https://www.youtube.com/watch?v=Vf-7EEGewBo&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=5) - [[TOP]] <br>
 [Entendendo a Função INDIRETO no Excel: Um Guia Prático](https://www.youtube.com/watch?v=qBoofO0LwlU) <br>
+[Domine a Função OU no Excel. [Guia Completo para Iniciantes]](https://www.youtube.com/watch?v=sDG8XLw1Id0) <br>
 
 [PROCV com Imagens](https://www.youtube.com/watch?v=4EbXU3fAod0) <br>
 [Todos os PROCs do Excel - PROCV, PROCX, PROCH e PROC](https://www.youtube.com/watch?v=OAcKN6PxIAI) <br>
