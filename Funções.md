@@ -14,9 +14,11 @@
 [ÍNDICE e CORRESP](https://www.hashtagtreinamentos.com/indice-e-corresp-excel?gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilymsimYx72MVCy5naViV_V-ocHNvVn1lC-NuFlYSzyFH92pVrNKdtncaAvR6EALw_wcB) - [[Busca]]<br>
 [SOMASES](https://support.microsoft.com/pt-br/office/fun%C3%A7%C3%A3o-somases-c9e748f5-7ea7-455d-9406-611cebce642b) - [[TOP]] <br>
 [INDIRETO](https://www.youtube.com/watch?v=Vf-7EEGewBo&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=5) - [[TOP]] <br>
+[Entendendo a Função INDIRETO no Excel: Um Guia Prático](https://www.youtube.com/watch?v=qBoofO0LwlU) <br>
 
 [PROCV com Imagens](https://www.youtube.com/watch?v=4EbXU3fAod0) <br>
 [Todos os PROCs do Excel - PROCV, PROCX, PROCH e PROC](https://www.youtube.com/watch?v=OAcKN6PxIAI) <br>
+[PROCX no Excel com 5 Exemplos Práticos para você Usar no Trabalho](https://www.youtube.com/watch?v=1w0ozKgy5Oo) - [[BASE]] <br>
 
 [Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
 [DESLOC](https://www.youtube.com/watch?v=KXSBjTJNGjA) <br>
