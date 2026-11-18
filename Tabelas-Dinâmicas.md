@@ -20,5 +20,6 @@
 **Outros**
 
 [Campo calculado em tabelas dibamicas](https://www.youtube.com/watch?v=eEZQNxUbSqA) - [[BASE]] <br>
+[Exibir percentual em Tabela Dinamica](https://www.youtube.com/watch?v=ZuWGrJ56490&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA&index=5) - [[TOP]] <br>
 
 
