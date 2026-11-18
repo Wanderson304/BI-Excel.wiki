@@ -1,5 +1,6 @@
-
 **Funções**
+
+Associado a [Formulas](https://github.com/Wanderson304/BI-Excel/wiki/Formulas) <br>
 
 [Curso Fórmulas e Funções](https://www.youtube.com/watch?v=au3JnEpcdRk&list=PL6qGoGo_993-fiyeH1wGV0kNsZWmUHBNR) <br>
 [Top 10 Funções mais Importantes no Excel | Exemplos Práticos Fórmulas Essenciais ](https://www.youtube.com/watch?v=yvcCGm-T4Ak) <br>
