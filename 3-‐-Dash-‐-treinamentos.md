@@ -45,7 +45,7 @@ Associado a [Case-Manutenção](https://github.com/Wanderson304/BI-Plataforma-Mi
 
 *Indicadores**
 
-01 - [Indicadores Empresarial no Excel](https://www.youtube.com/watch?v=AIfrzDttzNw) <br>
+01 - [Indicadores Empresarial no Excel](https://www.youtube.com/watch?v=AIfrzDttzNw) - ... <br>
 02 - [Planilha de Metas e Indicadores no Excel](https://www.youtube.com/watch?v=UBk8tQ3RmdU) <br>
 03 - [Como Criar uma Planilha de Monitoramento de Metas Semestrais no Planilhas Google | Tutorial Prático](https://www.youtube.com/watch?v=enBMubWTvcE) <br>
 04 - [[EXCEL] Como Criar um CONTROLE DE METAS no Excel com Indicadores Automáticos | Max Planilhas]() <br>
