@@ -43,6 +43,14 @@ Associado a [Case-Manutenção](https://github.com/Wanderson304/BI-Plataforma-Mi
 [Dashboard de Manutenção Excel - MTTR e MTBF](https://www.youtube.com/watch?v=v_U8ivR4_eg) <br>
 [Planilha Dashboard Gestão da Manutenção em Excel](https://www.youtube.com/watch?v=H7lRGV2aS-o) <br>
 
+*Indicadores**
+
+01 - [Indicadores Empresarial no Excel](https://www.youtube.com/watch?v=AIfrzDttzNw) <br>
+02 - [Planilha de Metas e Indicadores no Excel](https://www.youtube.com/watch?v=UBk8tQ3RmdU) <br>
+03 - [Como Criar uma Planilha de Monitoramento de Metas Semestrais no Planilhas Google | Tutorial Prático](https://www.youtube.com/watch?v=enBMubWTvcE) <br>
+04 - [[EXCEL] Como Criar um CONTROLE DE METAS no Excel com Indicadores Automáticos | Max Planilhas]() <br>
+05 - [[EXCEL] Como Fazer um Controle de Comissões no Excel | Vendas, Metas e Comissões](https://www.youtube.com/watch?v=oHCanWs3ub0) <br>
+
 **Projetos**
 
 ????
