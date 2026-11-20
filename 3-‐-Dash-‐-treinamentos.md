@@ -43,7 +43,7 @@ Associado a [Case-Manutenção](https://github.com/Wanderson304/BI-Plataforma-Mi
 [Dashboard de Manutenção Excel - MTTR e MTBF](https://www.youtube.com/watch?v=v_U8ivR4_eg) <br>
 [Planilha Dashboard Gestão da Manutenção em Excel](https://www.youtube.com/watch?v=H7lRGV2aS-o) <br>
 
-*Indicadores**
+**Indicadores**
 
 01 - [Indicadores Empresarial no Excel](https://www.youtube.com/watch?v=AIfrzDttzNw) - OK <br>
 02 - [Planilha de Metas e Indicadores no Excel](https://www.youtube.com/watch?v=UBk8tQ3RmdU) - ... <br>
