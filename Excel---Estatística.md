@@ -6,5 +6,5 @@ Associado a [Conhecimento gerais / Noções de Estatística Aplicada](https://gi
 
 **Outros**
 
-????
+[descobre quantos % x valor representa do Total](https://www.youtube.com/watch?v=5aConYXEKIg) - [[BASE]] <br>
 
