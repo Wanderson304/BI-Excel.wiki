@@ -9,4 +9,4 @@
 [Formulas em inglês](https://www.guiadoexcel.com.br/traducao-das-formulas-excel-ingles-portugues/) <br>
 [Gráfico de Barras com Progresso no Excel - Aprenda a Criar este Gráfico para seus Dashboards](https://www.youtube.com/watch?v=6x_IK2YNSeY&t=394s) <br>
 [Barra de Progresso Automática com CheckList no Excel | Planilha Dinâmica e Interativa](https://www.youtube.com/watch?v=mU05sSY7Sy4) <br>
-
+[Como usar o recurso consolidar](https://www.youtube.com/shorts/gJ1h3UTEUwk) - [[BASE]] <br>
