@@ -14,10 +14,11 @@ Associado a [Formulas](https://github.com/Wanderson304/BI-Excel/wiki/Formulas) <
 
 [Função de banco de Dados](https://www.aprenderexcel.com.br/2017/artigos/funcoes-de-banco-de-dados-no-excel) <br>
 [PROCH, PROCHV, INDICE E CORRESP](https://www.youtube.com/watch?v=OLv5vZ_4n1Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=6) <br>
-[ÍNDICE e CORRESP 1](https://www.hashtagtreinamentos.com/indice-e-corresp-excel?gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilymsimYx72MVCy5naViV_V-ocHNvVn1lC-NuFlYSzyFH92pVrNKdtncaAvR6EALw_wcB) - [[Busca]]<br>
-[ÍNDICE e CORRESP 2](https://www.youtube.com/watch?v=ypshhXb2_fA) <br>
-[ÍNDICE e CORRESP 3](https://www.youtube.com/watch?v=Cn5Jxko3iys) <br>
-[ÍNDICE e CORRESP 3](https://www.youtube.com/shorts/9yw1gZV-ArM) <br>
+[ÍNDICE e CORRESP 1](https://www.hashtagtreinamentos.com/indice-e-corresp-excel?gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilymsimYx72MVCy5naViV_V-ocHNvVn1lC-NuFlYSzyFH92pVrNKdtncaAvR6EALw_wcB) - [[BASE]] <br>
+[ÍNDICE e CORRESP 2](https://www.youtube.com/watch?v=9VgBeUlFO5o) - [[BASE]] <br>
+[ÍNDICE e CORRESP 3](https://www.youtube.com/watch?v=ypshhXb2_fA) - [[BASE]] <br>
+[ÍNDICE e CORRESP 4](https://www.youtube.com/watch?v=Cn5Jxko3iys) - [[BASE]] <br>
+[ÍNDICE e CORRESP 5](https://www.youtube.com/shorts/9yw1gZV-ArM) - [[BASE]] <br>
 [SOMASES](https://support.microsoft.com/pt-br/office/fun%C3%A7%C3%A3o-somases-c9e748f5-7ea7-455d-9406-611cebce642b) - [[TOP]] <br>
 [INDIRETO](https://www.youtube.com/watch?v=Vf-7EEGewBo&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=5) - [[TOP]] <br>
 [Entendendo a Função INDIRETO no Excel: Um Guia Prático](https://www.youtube.com/watch?v=qBoofO0LwlU) <br>
