@@ -15,6 +15,7 @@
 
 **Formato Tabela**
 
+[Formatar Tabela Dinamica](https://www.youtube.com/watch?v=1RJx0X-RmkM&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA&index=8) - [[BASE]] <br>
 [Tabela no Excel: 5 Vantagens e um Truque que Pouca Gente Conhece](https://www.youtube.com/watch?v=-rIBStvwNtw) - [[BASE]] <br>
 [Formatação Condicional / Tabela Dinâmica / Consolidar / Remover Duplicatas](https://www.youtube.com/watch?v=In15blRgRAw&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK&index=8) - [[BASE]] <br>
 
