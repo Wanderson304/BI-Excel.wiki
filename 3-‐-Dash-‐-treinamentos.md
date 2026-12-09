@@ -5,7 +5,8 @@
 [Como Fazer Dashboard Moderno e Completo no Excel | Baixar Grátis | Tabela e Gráfico Dinâmico](https://www.youtube.com/watch?v=VaM2r6vX5E4) - [[BASE]] -OK <br>
 [Criando Planilha e Dashboard no Excel Para Gestão de Indicadores e KPI de Produção, Operações e Problemas](https://www.youtube.com/watch?v=eEZQNxUbSqA) - [[BASE]] - OK  <br>
 [Dash - Como Fazer ANÁLISE DE DADOS no Excel Usando Apenas FÓRMULAS Inéditas](https://www.youtube.com/watch?v=WELw-onq2Bo) - ... <br>
-[Dashboard FORA de SÉRIE no EXCEL: Fácil, Completo e Eficiente]() - Personalizar Segmentação [[BASE]] <br>
+[Dashboard FORA de SÉRIE no EXCEL: Fácil, Completo e Eficiente](https://www.youtube.com/watch?v=Cgq7q5CVnAw&t=120s) - Personalizar Segmentação [[BASE]] <br>
+[[Excel] O fim das 12 planilhas: organize seus dados de uma vez](https://www.youtube.com/watch?v=l8AdIU0nR2Q) - [[BASE]] <br>
 
 [Mini-curso de Dashboard Parte 1](https://www.youtube.com/watch?v=tnep48b_v0g&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=10) - OK <br>
 [Mini-curso de Dashboard Parte 2](https://www.youtube.com/watch?v=33TGHx9AttY&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=15) - ... <br>
