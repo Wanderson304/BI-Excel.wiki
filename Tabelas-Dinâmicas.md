@@ -23,5 +23,6 @@
 
 [Campo calculado em tabelas dibamicas](https://www.youtube.com/watch?v=eEZQNxUbSqA) - [[BASE]] <br>
 [Exibir percentual em Tabela Dinamica](https://www.youtube.com/watch?v=ZuWGrJ56490&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA&index=5) - [[TOP]] <br>
+[Atualizar novas linhas e tabelas, na tabela Dinamica](https://www.youtube.com/watch?v=cp0Ksl--IMA&list=PLzklRS-BYZJqAXUUGZ1oOOjSp0q-VcHsO&index=2) - [[BASE]] <br>
 
 
