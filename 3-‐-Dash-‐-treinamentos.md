@@ -4,7 +4,7 @@
 [Como Fazer Dashboard Moderno e Bonito no Excel em 15 minutos | Grátis p/ Download](https://www.youtube.com/watch?v=tQ0S9SVnsYc) - [[BASE]] - OK <br>
 [Como Fazer Dashboard Moderno e Completo no Excel | Baixar Grátis | Tabela e Gráfico Dinâmico](https://www.youtube.com/watch?v=VaM2r6vX5E4) - [[BASE]] -OK <br>
 [Criando Planilha e Dashboard no Excel Para Gestão de Indicadores e KPI de Produção, Operações e Problemas](https://www.youtube.com/watch?v=eEZQNxUbSqA) - [[BASE]] - OK  <br>
-[Dash - Como Fazer ANÁLISE DE DADOS no Excel Usando Apenas FÓRMULAS Inéditas](https://www.youtube.com/watch?v=WELw-onq2Bo) - ... <br>
+[Dash - Como Fazer ANÁLISE DE DADOS no Excel Usando Apenas FÓRMULAS Inéditas](https://www.youtube.com/watch?v=WELw-onq2Bo) - 15:00 <br>
 [Dashboard FORA de SÉRIE no EXCEL: Fácil, Completo e Eficiente](https://www.youtube.com/watch?v=Cgq7q5CVnAw&t=120s) - Personalizar Segmentação [[BASE]] <br>
 [[Excel] O fim das 12 planilhas: organize seus dados de uma vez](https://www.youtube.com/watch?v=l8AdIU0nR2Q) - [[BASE]] <br>
 [Como Fazer uma Planilha de Controle de Dívidas e Parcelamentos no Excel](https://www.youtube.com/watch?v=-1o3LEZL75E) - [[BASE]] <br>
